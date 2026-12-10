@@ -6,6 +6,7 @@ const entry = `Session expired. Log in again. Your unsaved draft's last words we
 const outputFolder = "/output";
 const outputFile = `${outputFolder}/entry.txt`;
 
+// The 199-character cap comes from the bounty rules, not from taste.
 function enforceLimit(text) {
   const characterCount = [...text].length;
   if (characterCount > 199) {

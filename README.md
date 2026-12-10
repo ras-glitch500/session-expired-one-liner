@@ -21,3 +21,9 @@ npm run compose
 ## Why one line
 
 A timeout notice should fit in one line because the interruption itself is already asking for attention. A short message can be read before the reader has to decide whether to sign in again. For someone who just lost a draft, every extra instruction asks them to spend attention on the system instead of recovering what they were making. That small pause can make the loss feel twice as frustrating.
+
+## How it fails
+
+The notice arrives after the work is gone, so the line does not offer to save it.
+It names the draft the reader was still holding in their head and then stops mid-sentence.
+That break is the joke and the apology at the same time.

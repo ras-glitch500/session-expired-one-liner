@@ -1,0 +1,11 @@
+{
+  "name": "session-expired-one-liner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line of at most 199 characters: the session-expired notice, rewritten.",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "license": "MIT"
+}

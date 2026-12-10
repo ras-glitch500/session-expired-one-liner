@@ -1,6 +1,7 @@
 import { mkdirSync as makeDirectory, writeFileSync as saveUtf8 } from "node:fs";
 
 // Keep the entry as one literal so punctuation reaches the file unchanged.
+// Deliver the notice exactly as written; append nothing and trim nothing.
 const entry = `Session expired. Log in again. Your unsaved draft's last words were yours: "just let me finish this\u2014"`;
 const outputFolder = "/output";
 const outputFile = `${outputFolder}/entry.txt`;

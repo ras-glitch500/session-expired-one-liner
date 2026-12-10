@@ -4,12 +4,16 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ras-glitch500/session-expired-one-liner/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ras-glitch500/session-expired-one-liner/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-A tiny Node program that writes one line, at most 199 characters, to `/output/entry.txt`: the "your session has expired, please log in again" notice, rewritten to be as funny and as painful as possible.
+This program creates `/output` if needed and writes the following session-expired notice to `/output/entry.txt` as UTF-8, with no trailing newline:
+
+> Session expired. Log in again. Your unsaved draft's last words were yours: "just let me finish this—"
+
+It checks that the line is at most 199 characters before writing it.
 
 ## Run it
 
 ```sh
-node main.ts && cat /output/entry.txt
+npm start
 ```
 
 ---

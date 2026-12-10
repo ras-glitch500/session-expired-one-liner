@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Writes one line of at most 199 characters: the session-expired notice, rewritten.",
+  "description": "A short comic sign-in timeout entry, saved as a UTF-8 file.",
   "scripts": {
-    "start": "node main.ts"
+    "compose": "node main.ts"
   },
   "license": "MIT"
 }

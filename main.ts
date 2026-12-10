@@ -1,10 +1,22 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync as makeDirectory, writeFileSync as saveUtf8 } from "node:fs";
 
-const line = 'Session expired. Log in again. Your unsaved draft\'s last words were yours: "just let me finish this—"';
+// Keep the entry as one literal so punctuation reaches the file unchanged.
+const entry = `Session expired. Log in again. Your unsaved draft's last words were yours: "just let me finish this\u2014"`;
+const outputFolder = "/output";
+const outputFile = `${outputFolder}/entry.txt`;
 
-if (line.length > 199) {
-  throw new Error(`Entry is ${line.length} characters; the maximum is 199.`);
+function enforceLimit(text) {
+  const characterCount = [...text].length;
+  if (characterCount > 199) {
+    throw new Error(`Entry length ${characterCount} exceeds the 199-character cap.`);
+  }
 }
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
+function placeEntry(text) {
+  makeDirectory(outputFolder, { recursive: true });
+  saveUtf8(outputFile, text, { encoding: "utf8" });
+}
+
+// Validate first; writeFileSync receives no newline to append.
+enforceLimit(entry);
+placeEntry(entry);
